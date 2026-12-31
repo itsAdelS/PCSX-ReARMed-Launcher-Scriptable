@@ -1,0 +1,19 @@
+# Local ROMs, BIOS, disc images, archives and saves must never enter the repository
+*.bin
+*.cue
+*.ccd
+*.img
+*.iso
+*.sub
+*.chd
+*.pbp
+*.ecm
+*.zip
+*.7z
+*.srm
+*.state
+*.part
+saves/
+imports/
+engine-*/
+.DS_Store
