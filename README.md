@@ -1,6 +1,10 @@
 # Pocket Station
 
-An experimental standalone PlayStation emulator for Scriptable on iOS, built as an optional companion to [Pocket Arcade](https://github.com/itsAdelS/PocketArcadeScriptable). No accounts, advertising, or bundled games or console firmware.
+An experimental, open-source PlayStation emulation launcher and runtime integration for Scriptable on iOS, built as an optional companion to [Pocket Arcade](https://github.com/itsAdelS/PocketArcadeScriptable). It uses the existing [EmulatorJS 4.2.3](https://github.com/EmulatorJS/EmulatorJS/tree/4.2.3) frontend and [PCSX-ReARMed](https://github.com/EmulatorJS/pcsx_rearmed) emulation core; neither was developed by this project. No accounts, advertising, bundled games, or console firmware.
+
+The project’s contribution is the Scriptable-specific launcher and integration layer: local runtime caching, file selection and persistent imports, chunked disc loading, controller mapping, save management, console timing, and optional Pocket Arcade integration. This is not a new emulation core or a claim of authorship over upstream emulator code.
+
+This independent project is not affiliated with Sony or the Sony PocketStation accessory.
 
 ## Install
 1. Install Scriptable for iOS.
