@@ -16,6 +16,7 @@ This independent community integration is not affiliated with or endorsed by Son
 The PS1 Launcher expansion in Pocket Arcade launches the separate Scriptable script, never a cartridge hosted in Arcade's shared WebView. The two have independent storage and versioning.
 
 ## Features
+- Glacier edge-to-edge portrait controller (v0.1.15): original Pocket Arcade artwork, 15 mapped touch regions, multi-touch and diagonal input, pressed feedback and a no-disc input test. Landscape retains the classic controls; connecting a Bluetooth controller hides the touch panel. Choose classic from the system menu if preferred.
 - WebGL 2 / WebAssembly PCSX-ReARMed, with a WebGL 1 compatibility option.
 - Independent NTSC 60 Hz or PAL 50 Hz timing, and original/adaptive/fixed-frame-skip options. Device and game performance vary.
 - PlayStation-style face buttons, Bluetooth mapping, persistent controller settings.
@@ -31,3 +32,4 @@ The launcher is distributed under GPL-2.0-or-later; see [LICENSE](LICENSE). The 
 The launcher downloads unmodified runtime assets from [EmulatorJS 4.2.3](https://github.com/EmulatorJS/EmulatorJS/tree/4.2.3) and its [PCSX-ReARMed core](https://github.com/EmulatorJS/pcsx_rearmed). These upstream components retain their own licenses and notices; their source is available in those repositories. No compiled core, BIOS, game files, save files or copyrighted game assets are included in this repository.
 
 Experimental software. Full-speed operation and compatibility are not guaranteed on every device or game. Report issues with the launcher version, model/iOS version, and diagnostic log; omit game files, BIOS bytes and personal paths.
+
